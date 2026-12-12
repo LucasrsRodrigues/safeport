@@ -184,7 +184,7 @@ A v1 entra nas ondas 6 em diante: teste de restore, cópia extra, mais destinos,
 - **Nome:** Safeport.
 - **Motor:** restic + rclone embutidos; sem formato próprio.
 - **Repositório:** público, GPL-3.0 — https://github.com/LucasrsRodrigues/safeport
-- **Figma:** "Safeport — Design" — https://www.figma.com/design/5xhmL6kDtfdEy70ZiUXf1R (10 páginas; capa e visão geral prontas, marca provisória).
+- **Figma:** "Safeport — Design" — https://www.figma.com/design/5xhmL6kDtfdEy70ZiUXf1R (10 páginas; capa, visão geral, marca (03) e direção visual (05) propostas, aguardando aprovação).
 
 ## Decisões em aberto
 
