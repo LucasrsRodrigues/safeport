@@ -185,7 +185,7 @@ A v1 entra nas ondas 6 em diante: teste de restore, cópia extra, mais destinos,
 - **Motor:** restic + rclone embutidos; sem formato próprio.
 - **Marca:** escotilha esmeralda com escudo e camadas; tagline "Backup que volta." (aprovada 12 dez 2026).
 - **Repositório:** público, GPL-3.0 — https://github.com/LucasrsRodrigues/safeport
-- **Figma:** "Safeport — Design" — https://www.figma.com/design/5xhmL6kDtfdEy70ZiUXf1R (10 páginas preenchidas; marca e direção visual aprovadas em 12 dez 2026; 13 telas Light/Dark com specs e design system aguardando aprovação).
+- **Figma:** "Safeport — Design" — https://www.figma.com/design/5xhmL6kDtfdEy70ZiUXf1R (10 páginas preenchidas; marca e direção visual aprovadas em 12 dez 2026; 13 telas Light/Dark com specs e design system aprovados em 12 dez 2026).
 
 ## Decisões em aberto
 
