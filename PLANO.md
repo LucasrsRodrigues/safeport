@@ -183,6 +183,8 @@ A v1 entra nas ondas 6 em diante: teste de restore, cópia extra, mais destinos,
 
 - **Nome:** Safeport.
 - **Motor:** restic + rclone embutidos; sem formato próprio.
+- **Repositório:** público, GPL-3.0 — https://github.com/LucasrsRodrigues/safeport
+- **Figma:** "Safeport — Design" — https://www.figma.com/design/5xhmL6kDtfdEy70ZiUXf1R (10 páginas; capa e visão geral prontas, marca provisória).
 
 ## Decisões em aberto
 
@@ -190,4 +192,3 @@ A v1 entra nas ondas 6 em diante: teste de restore, cópia extra, mais destinos,
 2. **Destinos do MVP**: a lista acima (local, SFTP, S3-compatível, B2, Google Drive, OneDrive, Dropbox) está boa ou corta/adiciona algum?
 3. **iCloud Drive como destino**: tecnicamente é uma pasta, mas o iCloud pode tirar arquivos do disco ("otimizar armazenamento") e o restic escreve milhares de arquivos. Sugestão: permitir como "experimental" na v1, não no MVP.
 4. **Cliente OAuth próprio** (Google/Microsoft/Dropbox) ou usar os client IDs padrão do rclone no MVP? Sugestão: padrão do rclone no MVP, próprio na v1 (os padrões são compartilhados e têm limite de uso).
-5. **Repositório GitHub**: público com GPL-3.0 como Keyport/Wireport/Pocketport, ou privado como Mailport?
