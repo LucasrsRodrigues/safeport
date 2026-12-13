@@ -179,17 +179,18 @@ A v1 entra nas ondas 6 em diante: teste de restore, cópia extra, mais destinos,
 - Senha perdida = backup perdido. O app diz isso com todas as letras no passo da senha e não deixa pular o kit de recuperação.
 - Assinatura ad-hoc: usar o mesmo certificado local estável dos irmãos para a permissão de disco não cair a cada build.
 
-## Decisões fechadas (12 dez 2026)
+## Decisões fechadas (12–13 dez 2026)
 
 - **Nome:** Safeport.
 - **Motor:** restic + rclone embutidos; sem formato próprio.
 - **Marca:** escotilha esmeralda com escudo e camadas; tagline "Backup que volta." (aprovada 12 dez 2026).
 - **Repositório:** público, GPL-3.0 — https://github.com/LucasrsRodrigues/safeport
 - **Figma:** "Safeport — Design" — https://www.figma.com/design/5xhmL6kDtfdEy70ZiUXf1R (10 páginas preenchidas; marca e direção visual aprovadas em 12 dez 2026; 13 telas Light/Dark com specs e design system aprovados em 12 dez 2026).
+- **macOS mínimo:** 26+, como Mailport e Meetport (Liquid Glass; FSKit para montar versões no futuro). Decidido em 13 dez 2026.
+- **Destinos do MVP:** pasta local/disco externo, SFTP, S3-compatível, B2, Google Drive, OneDrive e Dropbox. Decidido em 13 dez 2026.
+- **iCloud Drive:** fora do MVP; entra na v1 como destino "experimental", com aviso sobre "otimizar armazenamento". Decidido em 13 dez 2026.
+- **OAuth:** client IDs padrão do rclone no MVP; clientes próprios (Google/Microsoft/Dropbox) na v1, porque os padrões são compartilhados e têm limite de uso. Decidido em 13 dez 2026.
 
 ## Decisões em aberto
 
-1. **macOS mínimo**: sugestão **26+**, como Mailport e Meetport (Liquid Glass, FSKit para montar versões no futuro). A alternativa é 15+.
-2. **Destinos do MVP**: a lista acima (local, SFTP, S3-compatível, B2, Google Drive, OneDrive, Dropbox) está boa ou corta/adiciona algum?
-3. **iCloud Drive como destino**: tecnicamente é uma pasta, mas o iCloud pode tirar arquivos do disco ("otimizar armazenamento") e o restic escreve milhares de arquivos. Sugestão: permitir como "experimental" na v1, não no MVP.
-4. **Cliente OAuth próprio** (Google/Microsoft/Dropbox) ou usar os client IDs padrão do rclone no MVP? Sugestão: padrão do rclone no MVP, próprio na v1 (os padrões são compartilhados e têm limite de uso).
+Nenhuma. Próximo passo: Fase 0.
